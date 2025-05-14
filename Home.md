@@ -1,4 +1,6 @@
-<!DOCTYPE html>
+
+![ChatGPT Image Apr 26, 2025, 02_08_10 PM](https://github.com/user-attachments/assets/3e4ab877-a818-4b58-a07b-dcf5a2acf346)
+[esp32server](server.html)<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
